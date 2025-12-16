@@ -1,0 +1,13 @@
+C:\Users\LENOVO\Desktop\Kuaför Projesi\KuaforProjesi1\bin\Debug\KuaforProjesi1.exe.config
+C:\Users\LENOVO\Desktop\Kuaför Projesi\KuaforProjesi1\bin\Debug\KuaforProjesi1.exe
+C:\Users\LENOVO\Desktop\Kuaför Projesi\KuaforProjesi1\bin\Debug\KuaforProjesi1.pdb
+C:\Users\LENOVO\Desktop\Kuaför Projesi\KuaforProjesi1\obj\Debug\KuaforProjesi1.csproj.AssemblyReference.cache
+C:\Users\LENOVO\Desktop\Kuaför Projesi\KuaforProjesi1\obj\Debug\KuaforProjesi1.Form1.resources
+C:\Users\LENOVO\Desktop\Kuaför Projesi\KuaforProjesi1\obj\Debug\KuaforProjesi1.Properties.Resources.resources
+C:\Users\LENOVO\Desktop\Kuaför Projesi\KuaforProjesi1\obj\Debug\KuaforProjesi1.csproj.GenerateResource.cache
+C:\Users\LENOVO\Desktop\Kuaför Projesi\KuaforProjesi1\obj\Debug\KuaforProjesi1.csproj.CoreCompileInputs.cache
+C:\Users\LENOVO\Desktop\Kuaför Projesi\KuaforProjesi1\obj\Debug\KuaforProjesi1.exe
+C:\Users\LENOVO\Desktop\Kuaför Projesi\KuaforProjesi1\obj\Debug\KuaforProjesi1.pdb
+C:\Users\LENOVO\Desktop\Kuaför Projesi\KuaforProjesi1\obj\Debug\KuaforProjesi1.Form3.resources
+C:\Users\LENOVO\Desktop\Kuaför Projesi\KuaforProjesi1\obj\Debug\KuaforProjesi1.AnaMenu.resources
+C:\Users\LENOVO\Desktop\Kuaför Projesi\KuaforProjesi1\obj\Debug\KuaforProjesi1.Form2.resources

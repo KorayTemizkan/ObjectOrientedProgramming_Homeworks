@@ -1,0 +1,55 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\LENOVO\\Desktop\\CarpismaDenetimi \u00D6devi\\CarpismaDenetimi2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{46AFE47B-94DF-45A8-8877-BA1EE6A066FC}|CarpismaDenetimi2.csproj|c:\\users\\lenovo\\desktop\\carpismadenetimi \u00F6devi\\carpismadenetimi2\\formlarklasoru\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{46AFE47B-94DF-45A8-8877-BA1EE6A066FC}|CarpismaDenetimi2.csproj|solutionrelative:formlarklasoru\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46AFE47B-94DF-45A8-8877-BA1EE6A066FC}|CarpismaDenetimi2.csproj|C:\\Users\\LENOVO\\Desktop\\CarpismaDenetimi \u00D6devi\\CarpismaDenetimi2\\formlarklasoru\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46AFE47B-94DF-45A8-8877-BA1EE6A066FC}|CarpismaDenetimi2.csproj|solutionrelative:formlarklasoru\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Menu.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\CarpismaDenetimi \u00D6devi\\CarpismaDenetimi2\\FormlarKlasoru\\Menu.cs",
+              "RelativeDocumentMoniker": "FormlarKlasoru\\Menu.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\CarpismaDenetimi \u00D6devi\\CarpismaDenetimi2\\FormlarKlasoru\\Menu.cs",
+              "RelativeToolTip": "FormlarKlasoru\\Menu.cs",
+              "ViewState": "AQIAALgAAAAAAAAAAAAiwMwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-17T11:56:28.58Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Menu.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\CarpismaDenetimi \u00D6devi\\CarpismaDenetimi2\\FormlarKlasoru\\Menu.cs",
+              "RelativeDocumentMoniker": "FormlarKlasoru\\Menu.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\CarpismaDenetimi \u00D6devi\\CarpismaDenetimi2\\FormlarKlasoru\\Menu.cs [Design]",
+              "RelativeToolTip": "FormlarKlasoru\\Menu.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-16T17:30:56.889Z",
+              "IsPinned": true,
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
